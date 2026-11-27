@@ -1,6 +1,6 @@
 # AI Assistance Chatbot
 
-A full-stack chatbot project with a Django REST backend and a Next.js frontend. The backend documentation describes OpenAI integration, chat sessions, a knowledge base, Persian/English support and Django Channels.
+A bilingual AI assistant with a Next.js interface and Django REST backend. The project includes an OpenAI integration, chat session management, a knowledge-base module, and real-time messaging code based on Django Channels.
 
 ## Explore the project
 
@@ -11,7 +11,7 @@ A full-stack chatbot project with a Django REST backend and a Next.js frontend. 
 - `frontend/lib/chatService.ts`: frontend service integration.
 - [Frontend demo](https://matinkafashian-ai-chatbot.vercel.app/).
 
-The demo interface has been observed loading; end-to-end model responses, uptime and capacity have not been validated in this documentation review. This repository should be reviewed on its own contents; it is not evidence for the separate multi-channel publishing/RAG project described in the author's resume.
+The demo interface has been observed loading; end-to-end model responses, uptime and capacity have not been validated in this documentation review. The separate publishing and retrieval application is documented in [Hayka](https://github.com/matinkafashian/agentic-content-platform).
 
 ## Local development
 
